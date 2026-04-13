@@ -1,0 +1,30 @@
+:root {
+  /* ── Colours ── */
+  --cream:        #F5F0E8;
+  --cream-dark:   #EDE6D8;
+  --ink:          #1A1714;
+  --ink-soft:     #2E2A26;
+  --warm:         #C8A97A;
+  --warm-dark:    #B08F5E;
+  --muted:        #8C8175;
+  --muted-light:  #B0A898;
+
+  /* ── Borders ── */
+  --border:       rgba(26, 23, 20, 0.12);
+  --border-dark:  rgba(26, 23, 20, 0.22);
+
+  /* ── Fonts ── */
+  --serif:  'Cormorant Garamond', Georgia, serif;
+  --mono:   'DM Mono', 'Courier New', monospace;
+
+  /* ── Spacing scale ── */
+  --space-xs:   0.5rem;
+  --space-sm:   1rem;
+  --space-md:   2rem;
+  --space-lg:   4rem;
+  --space-xl:   8rem;
+
+  /* ── Transitions ── */
+  --ease-out:   cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-expo:  cubic-bezier(0.77, 0, 0.175, 1);
+}

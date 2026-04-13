@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SceneSpace Studio</title>
+  <meta name="description" content="SceneSpace Studio — A creative sanctuary for photographers, directors, and artists." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAV
+  ══════════════════════════════════════ -->
+  <nav>
+    <a href="#hero" class="nav-logo">SceneSpace</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#spaces">Spaces</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#book">Book</a></li>
+    </ul>
+
+    <!-- Mobile hamburger -->
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section id="hero">
+
+    <!-- Left: Text -->
+    <div class="hero-text">
+      <p class="hero-eyebrow">Est. — Creative Studio · Amman</p>
+
+      <h1 class="hero-title">
+        <span class="title-word"><span class="title-inner">Scene</span></span>
+        <span class="title-word"><em><span class="title-inner">Space</span></em></span>
+        <span class="title-word"><span class="title-inner">Studio</span></span>
+      </h1>
+
+      <p class="hero-sub">
+        A creative sanctuary for photographers, directors, and artists.
+        Where your vision becomes reality.
+      </p>
+
+      <div class="hero-cta">
+        <!-- ★ BOOK NOW BUTTON — change href to your booking link, Calendly, etc. ★ -->
+        <a
+          href="mailto:hello@scenespacestudio.com?subject=Studio%20Booking%20Enquiry&body=Hi%2C%20I%27d%20like%20to%20book%20a%20studio%20session.%0A%0AName%3A%20%0ADate%20%26%20Time%3A%20%0ASpace%20Required%3A%20%0AType%20of%20Shoot%3A%20%0AAdditional%20notes%3A"
+          class="btn-book"
+        >
+          Book a Session
+        </a>
+
+        <a href="#work" class="btn-scroll-link">
+          View Work
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M7 2v10M2 7l5 5 5-5" stroke="currentColor" stroke-width="1"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Visual panel -->
+    <div class="hero-visual">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-noise"        aria-hidden="true"></div>
+
+      <div class="hero-tag" aria-hidden="true">
+        <span class="hero-tag-line">Your vision,</span>
+        <span class="hero-tag-line">our space.</span>
+      </div>
+
+      <div class="hero-big-num" aria-hidden="true">01</div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       MARQUEE TICKER
+  ══════════════════════════════════════ -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <!-- Duplicated for seamless loop -->
+      <span class="marquee-item">Photography</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Film &amp; Video</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Fashion Shoots</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Brand Content</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Creative Direction</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Editorial</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Commercial</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Portraits</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Photography</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Film &amp; Video</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Fashion Shoots</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Brand Content</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Creative Direction</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Editorial</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Commercial</span><span class="marquee-dot">·</span>
+      <span class="marquee-item">Portraits</span><span class="marquee-dot">·</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════ -->
+  <section id="about">
+
+    <div class="about-label-wrap">
+      <p class="section-label">About the Studio</p>
+    </div>
+
+    <div class="about-body">
+      <h2>We build the <em>backdrop</em><br>for your best work.</h2>
+
+      <p>
+        SceneSpace Studio is a fully-equipped creative space designed for those who refuse
+        to compromise. Every corner is intentional — from the precision lighting rigs
+        to the textures on the walls.
+      </p>
+
+      <p>
+        Whether you're shooting a campaign, filming a short, or crafting editorial content,
+        our studios give you the environment — and the freedom — to push your work further
+        than anywhere else in the city.
+      </p>
+
+      <!-- ★ Edit your specialities below ★ -->
+      <div class="about-tags">
+        <span class="about-tag">Photography</span>
+        <span class="about-tag">Film &amp; Video</span>
+        <span class="about-tag">Fashion</span>
+        <span class="about-tag">Commercial</span>
+        <span class="about-tag">Editorial</span>
+        <span class="about-tag">Portraits</span>
+        <span class="about-tag">Brand Content</span>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="divider"><span>Our Spaces</span></div>
+
+  <!-- ══════════════════════════════════════
+       SPACES
+  ══════════════════════════════════════ -->
+  <section id="spaces">
+
+    <div class="spaces-header">
+      <h2 class="spaces-title">The<br><em>Studios</em></h2>
+      <span class="spaces-count">03 Spaces Available</span>
+    </div>
+
+    <div class="spaces-grid">
+
+      <!-- ★ Edit studio names, sizes, and features below ★ -->
+
+      <article class="space-card">
+        <p class="space-card-num">01</p>
+        <h3 class="space-card-name">The White Loft</h3>
+        <p class="space-card-size">120 sqm · 6m ceiling</p>
+        <p class="space-card-desc">
+          A flooded-light infinity-wall studio with floor-to-ceiling windows.
+          The go-to for fashion, editorial, and product photography.
+        </p>
+        <ul class="space-card-features">
+          <li>Infinity cyclorama wall</li>
+          <li>6-metre ceiling height</li>
+          <li>Natural + strobe lighting</li>
+          <li>Changing &amp; wardrobe room</li>
+          <li>Client lounge area</li>
+        </ul>
+        <div class="space-card-line"></div>
+        <span class="space-card-arrow" aria-hidden="true">↗</span>
+      </article>
+
+      <article class="space-card">
+        <p class="space-card-num">02</p>
+        <h3 class="space-card-name">The Dark Room</h3>
+        <p class="space-card-size">80 sqm · Full blackout</p>
+        <p class="space-card-desc">
+          A blackout studio built for moody, dramatic, and high-contrast work.
+          Full light control, coloured gels, and a flexible backdrop system.
+        </p>
+        <ul class="space-card-features">
+          <li>Full blackout capability</li>
+          <li>Coloured gel lighting kit</li>
+          <li>Modular backdrop system</li>
+          <li>DMX lighting control</li>
+          <li>Fog &amp; haze machine</li>
+        </ul>
+        <div class="space-card-line"></div>
+        <span class="space-card-arrow" aria-hidden="true">↗</span>
+      </article>
+
+      <article class="space-card">
+        <p class="space-card-num">03</p>
+        <h3 class="space-card-name">The Raw Space</h3>
+        <p class="space-card-size">200 sqm · Open plan</p>
+        <p class="space-card-desc">
+          Exposed concrete, industrial textures, and an open floor plan. Perfect for
+          lifestyle, editorial, and film productions with an urban edge.
+        </p>
+        <ul class="space-card-features">
+          <li>Exposed concrete &amp; brick</li>
+          <li>Open plan, no fixed sets</li>
+          <li>Loading bay vehicle access</li>
+          <li>Mezzanine level</li>
+          <li>Production office</li>
+        </ul>
+        <div class="space-card-line"></div>
+        <span class="space-card-arrow" aria-hidden="true">↗</span>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       WORK / PORTFOLIO
+  ══════════════════════════════════════ -->
+  <section id="work">
+
+    <div class="work-header">
+      <h2 class="work-title">Selected<br><em>Work</em></h2>
+      <!-- ★ VIEW ALL BUTTON — top-right of the Work section, styled with class="work-see-all"
+           Restore when portfolio page is ready:
+           <a href="portfolio.html" class="work-see-all">View All Projects</a> -->
+    </div>
+
+    <!--
+      ★ TO ADD REAL PHOTOS:
+         Replace the <div class="work-item-bg"></div> with:
+         <div class="work-item-bg" style="background-image: url('images/your-photo.jpg')"></div>
+         Or use a regular <img> tag inside .work-item
+    -->
+    <div class="work-grid">
+
+      <div class="work-item">
+        <div class="work-item-bg"></div>
+        <div class="work-item-overlay"></div>
+        <div class="work-item-info">
+          <p class="work-item-title">Autumn Campaign Series</p>
+          <p class="work-item-cat">Fashion · Editorial</p>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <div class="work-item-bg"></div>
+        <div class="work-item-overlay"></div>
+        <div class="work-item-info">
+          <p class="work-item-title">Brand Identity Shoot</p>
+          <p class="work-item-cat">Commercial · Product</p>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <div class="work-item-bg"></div>
+        <div class="work-item-overlay"></div>
+        <div class="work-item-info">
+          <p class="work-item-title">Portrait Series</p>
+          <p class="work-item-cat">Editorial · Portrait</p>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <div class="work-item-bg"></div>
+        <div class="work-item-overlay"></div>
+        <div class="work-item-info">
+          <p class="work-item-title">Film Short — "Liminal"</p>
+          <p class="work-item-cat">Film · Creative</p>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <div class="work-item-bg"></div>
+        <div class="work-item-overlay"></div>
+        <div class="work-item-info">
+          <p class="work-item-title">Agency Content Sprint</p>
+          <p class="work-item-cat">Commercial · Brand</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       STATS
+  ══════════════════════════════════════ -->
+  <section id="stats" aria-label="Studio stats">
+    <!-- ★ Edit numbers below ★ -->
+    <div class="stat">
+      <div class="stat-num">3<span>+</span></div>
+      <p class="stat-label">Studio Spaces</p>
+    </div>
+    <div class="stat">
+      <div class="stat-num">500<span>+</span></div>
+      <p class="stat-label">Shoots Hosted</p>
+    </div>
+    <div class="stat">
+      <div class="stat-num">24<span>h</span></div>
+      <p class="stat-label">Access Available</p>
+    </div>
+    <div class="stat">
+      <div class="stat-num">100<span>%</span></div>
+      <p class="stat-label">Client Satisfaction</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       PRICING
+  ══════════════════════════════════════ -->
+  <section id="pricing">
+
+    <div class="pricing-intro">
+      <h2>Honest <em>pricing</em> for every kind of shoot.</h2>
+      <p>
+        No hidden fees, no complicated packages. Just great space at transparent rates.
+        Contact us for custom quotes on multi-day bookings or full-studio takeovers.
+      </p>
+    </div>
+
+    <!-- ★ Edit prices and features below ★ -->
+    <div class="pricing-grid">
+
+      <div class="price-card">
+        <span class="price-tag">01 — Half Day</span>
+        <h3 class="price-name">4 Hours</h3>
+        <div class="price-amount">$250</div>
+        <p class="price-period">Per studio space</p>
+        <ul class="price-features">
+          <li>Any single studio</li>
+          <li>Basic equipment included</li>
+          <li>1 assistant on request</li>
+          <li>Changing area access</li>
+        </ul>
+        <a href="mailto:hello@scenespacestudio.com?subject=Booking%3A%20Half%20Day" class="btn-outline">Book This</a>
+      </div>
+
+      <div class="price-card featured">
+        <span class="price-badge">Most Popular</span>
+        <span class="price-tag">02 — Full Day</span>
+        <h3 class="price-name">8 Hours</h3>
+        <div class="price-amount">$420</div>
+        <p class="price-period">Per studio space</p>
+        <ul class="price-features">
+          <li>Any single studio</li>
+          <li>Full equipment package</li>
+          <li>Dedicated studio assistant</li>
+          <li>Client lounge access</li>
+          <li>Priority booking</li>
+        </ul>
+        <a href="mailto:hello@scenespacestudio.com?subject=Booking%3A%20Full%20Day" class="btn-outline">Book This</a>
+      </div>
+
+      <div class="price-card">
+        <span class="price-tag">03 — Multi-Studio</span>
+        <h3 class="price-name">Full Access</h3>
+        <div class="price-amount">$680</div>
+        <p class="price-period">All three studios, full day</p>
+        <ul class="price-features">
+          <li>All 3 studio spaces</li>
+          <li>Complete equipment suite</li>
+          <li>2 studio assistants</li>
+          <li>Private client lounge</li>
+          <li>Catering coordination</li>
+        </ul>
+        <a href="mailto:hello@scenespacestudio.com?subject=Booking%3A%20Full%20Access" class="btn-outline">Book This</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       BOOK CTA
+  ══════════════════════════════════════ -->
+  <section id="book">
+    <div class="book-bg-word" aria-hidden="true">BOOK</div>
+
+    <div class="book-inner">
+      <p class="book-eyebrow">Ready when you are</p>
+      <h2 class="book-title">Book your<br><em>session</em></h2>
+      <p class="book-sub">
+        Reach out and we'll confirm your booking within 24 hours.
+        For same-day enquiries, send us a WhatsApp.
+      </p>
+
+      <div class="book-cta-wrap">
+
+        <!--
+          ★ MAIN BOOK NOW BUTTON
+          Option A — Email (current):
+            href="mailto:hello@scenespacestudio.com?subject=Booking..."
+          Option B — Calendly:
+            href="https://calendly.com/your-name" target="_blank"
+          Option C — Any booking form/link:
+            href="https://your-booking-link.com" target="_blank"
+        -->
+        <a
+          href="mailto:hello@scenespacestudio.com?subject=Studio%20Booking%20Enquiry&body=Hi%2C%20I%27d%20like%20to%20book%20a%20studio%20session.%0A%0AName%3A%20%0ADate%20%26%20Time%3A%20%0ASpace%20Required%3A%20%0AType%20of%20Shoot%3A%20%0AAdditional%20notes%3A"
+          class="btn-book-lg"
+        >
+          Book Now →
+        </a>
+
+        <span class="book-or">or</span>
+
+        <!--
+          ★ WHATSAPP BUTTON
+          Replace the number below with your real WhatsApp number.
+          Format: country code + number, no + or spaces.
+          Example Jordan: 9625XXXXXXXX
+        -->
+        <a
+          href="https://wa.me/9625XXXXXXXX?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20booking%20SceneSpace%20Studio."
+          class="btn-ghost"
+          target="_blank"
+          rel="noopener"
+        >
+          WhatsApp Us
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer>
+
+    <div class="footer-brand">
+      <p class="footer-brand-name">SceneSpace</p>
+      <p>
+        A creative studio built for photographers, filmmakers, and brands
+        who demand more from their space.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#spaces">Spaces</a></li>
+        <li><a href="#work">Portfolio</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#book">Book</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <!-- ★ Replace with your real email ★ -->
+        <li><a href="mailto:hello@scenespacestudio.com">hello@scenespacestudio.com</a></li>
+        <!-- ★ Replace with your real Instagram handle ★ -->
+        <li><a href="https://instagram.com/scenespacestudio" target="_blank" rel="noopener">@scenespacestudio</a></li>
+        <li><a href="#book">Book a Session</a></li>
+      </ul>
+    </div>
+
+  </footer>
+
+  <div class="footer-bottom">
+    <p>© 2025 SceneSpace Studio. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="https://instagram.com/scenespacestudio" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SCRIPTS (CDN — no install needed)
+  ══════════════════════════════════════ -->
+
+  <!-- Lenis smooth scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+  <!-- GSAP core -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <!-- GSAP ScrollTrigger plugin -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- App modules -->
+  <script type="module">
+    import { initNav }        from './js/nav.js';
+    import { initAnimations } from './js/animations.js';
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initNav();
+      initAnimations();
+    });
+  </script>
+
+</body>
+</html>

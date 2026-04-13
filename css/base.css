@@ -1,0 +1,122 @@
+html {
+  scroll-behavior: auto; /* Lenis handles this */
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ── Utility ── */
+.section-label {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 0 var(--space-lg);
+}
+
+.divider span {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* ── Buttons ── */
+.btn-book {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 1rem 2.5rem;
+  border: 1px solid var(--ink);
+  transition: background 0.35s var(--ease-out), color 0.35s var(--ease-out);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-book:hover {
+  background: var(--warm);
+  border-color: var(--warm);
+  color: var(--ink);
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 1px solid currentColor;
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.9rem 2rem;
+  width: 100%;
+  text-align: center;
+  transition: background 0.4s, color 0.4s, border-color 0.4s;
+}
+
+.btn-outline:hover {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.btn-scroll-link {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: color 0.2s;
+  padding: 0.6rem 0;
+  min-height: 44px;
+}
+
+.btn-scroll-link:hover { color: var(--ink); }
+
+.btn-scroll-link svg {
+  transition: transform 0.3s var(--ease-out);
+}
+
+.btn-scroll-link:hover svg {
+  transform: translateY(4px);
+}
+
+/* ── GSAP reveal classes ── */
+.split-line {
+  overflow: hidden;
+  display: block;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
